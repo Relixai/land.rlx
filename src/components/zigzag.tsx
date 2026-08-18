@@ -8,9 +8,9 @@ export default function Zigzag() {
 
           {/* Section header */}
           <div className="max-w-3xl mx-auto text-center pb-12 md:pb-16">
-            <div className="inline-flex text-sm font-semibold py-1 px-3 m-2 text-green-600 bg-green-200 rounded-full mb-4">Step into the Future!</div>
-            <h1 className="text-center text-2xl text-white font-extrabold mb-4">The Next Generation of AI Chat Solutions</h1>
-            <p className="text-xl text-gray-400">Bridging the gap between innovation and interaction, we introduce a chatbot experience that sets new standards in digital communication.</p>
+            <div className="inline-flex text-sm font-semibold py-1 px-3 m-2 text-green-600 bg-green-200 rounded-full mb-4">From brief to final delivery</div>
+            <h1 className="text-center text-2xl text-white font-extrabold mb-4">A production partner for the AI-native era</h1>
+            <p className="text-xl text-gray-400">We combine creative direction, generative tools, and human craft to make ambitious media faster—without losing the point of view.</p>
           </div>
 
           {/* Items */}
@@ -25,27 +25,27 @@ export default function Zigzag() {
               {/* Content */}
               <div className="max-w-xl md:max-w-none md:w-full mx-auto md:col-span-7 lg:col-span-6" data-aos="fade-right">
                 <div className="md:pr-4 lg:pr-12 xl:pr-16">
-                  <div className="font-architects-daughter text-xl text-purple-600 mb-2">AI Like Never Before!</div>
-                  <h3 className="text-2xl text-white font-extrabold mb-3">Designed for the Modern User</h3>
-                  <p className="text-xl text-gray-400 mb-4">Engage with our state-of-the-art chatbot, designed to provide you with instant responses and a seamless experience.</p>
+                  <div className="font-architects-daughter text-xl text-purple-600 mb-2">Strategy + pre-production</div>
+                  <h3 className="text-2xl text-white font-extrabold mb-3">Start with a clear creative system</h3>
+                  <p className="text-xl text-gray-400 mb-4">We turn business goals into a focused concept, visual language, and production plan before generation begins.</p>
                   <ul className="text-lg text-gray-400 -mb-2">
                     <li className="flex items-center mb-2">
                       <svg className="w-3 h-3 fill-current text-green-500 mr-2 shrink-0" viewBox="0 0 12 12" xmlns="http://www.w3.org/2000/svg">
                         <path d="M10.28 2.28L3.989 8.575 1.695 6.28A1 1 0 00.28 7.695l3 3a1 1 0 001.414 0l7-7A1 1 0 0010.28 2.28z" />
                       </svg>
-                      <span>Cutting-edge AI technology</span>
+                      <span>Campaign concepts and scripts</span>
                     </li>
                     <li className="flex items-center mb-2">
                       <svg className="w-3 h-3 fill-current text-green-500 mr-2 shrink-0" viewBox="0 0 12 12" xmlns="http://www.w3.org/2000/svg">
                         <path d="M10.28 2.28L3.989 8.575 1.695 6.28A1 1 0 00.28 7.695l3 3a1 1 0 001.414 0l7-7A1 1 0 0010.28 2.28z" />
                       </svg>
-                      <span>Smart, evolving interactions</span>
+                      <span>Storyboards and visual direction</span>
                     </li>
                     <li className="flex items-center">
                       <svg className="w-3 h-3 fill-current text-green-500 mr-2 shrink-0" viewBox="0 0 12 12" xmlns="http://www.w3.org/2000/svg">
                         <path d="M10.28 2.28L3.989 8.575 1.695 6.28A1 1 0 00.28 7.695l3 3a1 1 0 001.414 0l7-7A1 1 0 0010.28 2.28z" />
                       </svg>
-                      <span>Tailored user responses</span>
+                      <span>Deliverables and channel planning</span>
                     </li>
                   </ul>
                 </div>
@@ -61,27 +61,27 @@ export default function Zigzag() {
               {/* Content */}
               <div className="max-w-xl md:max-w-none md:w-full mx-auto md:col-span-7 lg:col-span-6" data-aos="fade-left">
                 <div className="md:pl-4 lg:pl-12 xl:pl-16">
-                  <div className="font-architects-daughter text-xl text-purple-600 mb-2">Chat Dynamics</div>
-                  <h3 className="text-2xl text-white font-extrabold mb-3">Where Speed Meets Simplicity</h3>
-                  <p className="text-xl text-gray-400 mb-4">Dive into a world of seamless chat design, where instant access meets efficient problem resolution.</p>
+                  <div className="font-architects-daughter text-xl text-purple-600 mb-2">AI production + post</div>
+                  <h3 className="text-2xl text-white font-extrabold mb-3">Create more without lowering the bar</h3>
+                  <p className="text-xl text-gray-400 mb-4">Our production workflow blends AI video and imagery with editorial judgment, motion, sound, and polish.</p>
                   <ul className="text-lg text-gray-400 -mb-2">
                     <li className="flex items-center mb-2">
                       <svg className="w-3 h-3 fill-current text-green-500 mr-2 shrink-0" viewBox="0 0 12 12" xmlns="http://www.w3.org/2000/svg">
                         <path d="M10.28 2.28L3.989 8.575 1.695 6.28A1 1 0 00.28 7.695l3 3a1 1 0 001.414 0l7-7A1 1 0 0010.28 2.28z" />
                       </svg>
-                      <span>Intuitive chat design</span>
+                      <span>Generative video and image production</span>
                     </li>
                     <li className="flex items-center mb-2">
                       <svg className="w-3 h-3 fill-current text-green-500 mr-2 shrink-0" viewBox="0 0 12 12" xmlns="http://www.w3.org/2000/svg">
                         <path d="M10.28 2.28L3.989 8.575 1.695 6.28A1 1 0 00.28 7.695l3 3a1 1 0 001.414 0l7-7A1 1 0 0010.28 2.28z" />
                       </svg>
-                      <span>Instant user access</span>
+                      <span>Editing, motion, and sound</span>
                     </li>
                     <li className="flex items-center">
                       <svg className="w-3 h-3 fill-current text-green-500 mr-2 shrink-0" viewBox="0 0 12 12" xmlns="http://www.w3.org/2000/svg">
                         <path d="M10.28 2.28L3.989 8.575 1.695 6.28A1 1 0 00.28 7.695l3 3a1 1 0 001.414 0l7-7A1 1 0 0010.28 2.28z" />
                       </svg>
-                      <span>Rapid data retrieval</span>
+                      <span>Human review and final finishing</span>
                     </li>
                   </ul>
                 </div>
@@ -97,27 +97,27 @@ export default function Zigzag() {
               {/* Content */}
               <div className="max-w-xl md:max-w-none md:w-full mx-auto md:col-span-7 lg:col-span-6" data-aos="fade-right">
                 <div className="md:pr-4 lg:pr-12 xl:pr-16">
-                  <div className="font-architects-daughter text-xl text-purple-600 mb-2">Unlimited Memory, Unlimited Potential</div>
-                  <h3 className="text-2xl text-white font-extrabold mb-3">Harness the Power of Vectors</h3>
-                  <p className="text-xl text-gray-400 mb-4">Discover unparalleled data storage and retrieval, all powered by our advanced vector database technology.</p>
+                  <div className="font-architects-daughter text-xl text-purple-600 mb-2">Consulting + enablement</div>
+                  <h3 className="text-2xl text-white font-extrabold mb-3">Build a repeatable creative engine</h3>
+                  <p className="text-xl text-gray-400 mb-4">We help your team choose the right tools, document the workflow, and turn experiments into a durable capability.</p>
                   <ul className="text-lg text-gray-400 -mb-2">
                     <li className="flex items-center mb-2">
                       <svg className="w-3 h-3 fill-current text-green-500 mr-2 shrink-0" viewBox="0 0 12 12" xmlns="http://www.w3.org/2000/svg">
                         <path d="M10.28 2.28L3.989 8.575 1.695 6.28A1 1 0 00.28 7.695l3 3a1 1 0 001.414 0l7-7A1 1 0 0010.28 2.28z" />
                       </svg>
-                      <span>Efficient vector database</span>
+                      <span>Tool-stack evaluation</span>
                     </li>
                     <li className="flex items-center mb-2">
                       <svg className="w-3 h-3 fill-current text-green-500 mr-2 shrink-0" viewBox="0 0 12 12" xmlns="http://www.w3.org/2000/svg">
                         <path d="M10.28 2.28L3.989 8.575 1.695 6.28A1 1 0 00.28 7.695l3 3a1 1 0 001.414 0l7-7A1 1 0 0010.28 2.28z" />
                       </svg>
-                      <span>Rapid data retrieval</span>
+                      <span>Prompt systems and production playbooks</span>
                     </li>
                     <li className="flex items-center">
                       <svg className="w-3 h-3 fill-current text-green-500 mr-2 shrink-0" viewBox="0 0 12 12" xmlns="http://www.w3.org/2000/svg">
                         <path d="M10.28 2.28L3.989 8.575 1.695 6.28A1 1 0 00.28 7.695l3 3a1 1 0 001.414 0l7-7A1 1 0 0010.28 2.28z" />
                       </svg>
-                      <span>Expansive memory capabilities</span>
+                      <span>Hands-on team training</span>
                     </li>
                   </ul>
                 </div>

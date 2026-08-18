@@ -17,16 +17,20 @@ export const HeroSection = () => {
       </div>
 
       {/* Column 2: Text and CTA */}
-      <div className="text-center md:text-left">
-        <h1 className="text-3xl md:text-5xl font-bold text-gray-800">
-          Hello, I&#39;m <span className="text-relix-blue">Relix</span>!
-        </h1>
-        <p className="mt-4 text-base md:text-xl text-gray-600 ">
-          Advanced Agents at your Fingertips <br />
+      <div className="max-w-xl text-center md:text-left">
+        <p className="mb-3 text-sm font-semibold uppercase tracking-[0.2em] text-relix-green">
+          AI media studio + consultancy
         </p>
-        <Link href="/get-started">
+        <h1 className="text-3xl md:text-5xl font-bold text-gray-800">
+          AI media built to move your brand forward.
+        </h1>
+        <p className="mt-4 text-base md:text-xl text-gray-600">
+          Relix creates cinematic video, campaign assets, and practical AI
+          workflows—from the first idea to the final delivery.
+        </p>
+        <Link href="/contact">
           <span className="mt-8 inline-block bg-relix-green text-white py-3 px-6 rounded-full text-sm md:text-base font-semibold shadow-lg hover:bg-relix-blue transition-colors">
-            Get Started
+            Start a project
           </span>
         </Link>
       </div>

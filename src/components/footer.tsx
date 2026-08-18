@@ -35,7 +35,7 @@ export default function Footer() {
                 {/*<h6 className="text-gray-200 font-medium mb-1">Products</h6>*/}
                 <ul>
                   <li className="mb-1">
-                    <Link href="https://chat.relix.ai" className="text-gray-400 hover:text-gray-100 transition duration-150 ease-in-out">Web Studio</Link>
+                    <Link href="/services" className="text-gray-400 hover:text-gray-100 transition duration-150 ease-in-out">Services</Link>
                   </li>
                   {/*<li className="mb-1">
                     <Link href="https://faceify.relix.ai" className="text-gray-400 hover:text-gray-100 transition duration-150 ease-in-out">Faceify</Link>
@@ -139,7 +139,7 @@ export default function Footer() {
             </ul>
 
             {/* Copyrights note */}
-            <div className="text-gray-400 text-sm mr-4">&copy; 2024 Relix. Crafting Digital Excellence. </div>
+            <div className="text-gray-400 text-sm mr-4">&copy; 2026 Relix. AI media, thoughtfully made.</div>
 
           </div>
 

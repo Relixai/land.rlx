@@ -1,46 +1,43 @@
-'use client';
-import { useState } from 'react';
+const features = [
+  {
+    id: 1,
+    title: 'AI Video Production',
+    description: 'Concept-driven video for campaigns, product launches, social content, and brand storytelling.',
+    expandedText: 'We combine creative direction, generative video, editing, motion, sound, and human finishing to produce work that feels intentional—not automated.'
+  },
+  {
+    id: 2,
+    title: 'Campaign Creative',
+    description: 'A connected system of video, imagery, and cutdowns built for every channel your audience uses.',
+    expandedText: 'Turn one strong campaign idea into a flexible library of launch films, paid-social variations, stills, and platform-ready formats.'
+  },
+  {
+    id: 3,
+    title: 'Creative Strategy',
+    description: 'Clear concepts, visual direction, and production plans grounded in your brand and business goals.',
+    expandedText: 'We help define the audience, message, creative territory, and deliverables before production begins, giving every asset a reason to exist.'
+  },
+  {
+    id: 4,
+    title: 'Rapid Prototyping',
+    description: 'Explore more creative directions before committing budget to a full production.',
+    expandedText: 'We use AI to test scripts, storyboards, styles, and motion quickly so your team can make confident decisions earlier.'
+  },
+  {
+    id: 5,
+    title: 'AI Workflow Design',
+    description: 'Repeatable creative systems that fit the way your marketing and production teams already work.',
+    expandedText: 'From tool selection to prompt libraries, review loops, and asset organization, we design workflows your team can actually sustain.'
+  },
+  {
+    id: 6,
+    title: 'Team Enablement',
+    description: 'Hands-on consulting and training for teams ready to use AI with more confidence and control.',
+    expandedText: 'We translate a fast-moving tool landscape into practical playbooks, guided sessions, and recommendations tailored to your goals.'
+  }
+];
 
 export const FeaturesSection = () => {
-  const [features] = useState([
-    {
-      id: 1,
-      title: 'AI Simplified',
-      description: 'We use AI to make your life easier, automating tasks and processes with smart, adaptive technology.',
-      expandedText: 'Our AI solutions are designed to simplify complex operations, helping you focus on what really matters. From automating customer interactions to processing large datasets, Relix AI is your partner in innovation.'
-    },
-    {
-      id: 2,
-      title: 'Smart Content Generation',
-      description: 'Our brand new models generate relevant content with less data, enhancing efficiency and accuracy.',
-      expandedText: 'With the latest advancements in machine learning, our models require less data to produce high-quality results, ensuring your content is not only fast but also accurate and relevant to your needs.'
-    },
-    {
-      id: 3,
-      title: 'Cutting-edge Research',
-      description: 'We leverage insights from our research division to bring you the latest developments in AI technology.',
-      expandedText: 'Stay ahead of the curve with groundbreaking AI innovations. Our research team works tirelessly to discover and integrate the newest technologies into our products.'
-    },
-    {
-      id: 4,
-      title: 'Advanced Knowledge Management',
-      description: 'Our advanced knowledge management systems provide you with the best possible experience.',
-      expandedText: 'Organize, access, and utilize information more efficiently with our sophisticated knowledge management solutions, tailored to your business needs.'
-    },
-    {
-      id: 5,
-      title: 'Comprehensive AI Integration',
-      description: 'From data pipelines to LLM applications, our research department collaborates directly with your team.',
-      expandedText: 'We help integrate complex AI systems into your business processes, ensuring seamless operation and maximum benefit.'
-    },
-    {
-      id: 6,
-      title: 'Security and Reliability',
-      description: 'Secure data storage systems protect your information while ensuring accessibility.',
-      expandedText: 'Our commitment to security means your data is always safe with us, backed by the latest in encryption and compliance standards.'
-    }
-  ]);
-
   return (
     <div className="max-w-6xl mx-5 space-y-6">
       {features.map(feature => (

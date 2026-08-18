@@ -6,8 +6,8 @@ import "./globals.css";
 const inter = Inter({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: "Relix AI",
-  description: "An AI service provider.",
+  title: "Relix | AI Media Studio & Consultancy",
+  description: "AI video production, campaign creative, and practical AI workflow consulting for brands and creative teams.",
 };
 
 export default function RootLayout({
